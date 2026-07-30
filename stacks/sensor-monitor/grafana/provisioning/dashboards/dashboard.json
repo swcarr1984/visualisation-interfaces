@@ -1,0 +1,72 @@
+{
+  "uid": "test-sensor-dashboard",
+  "title": "Test Sensor Graphical Page",
+  "timezone": "browser",
+  "refresh": "10s",
+  "schemaVersion": 39,
+  "version": 1,
+  "panels": [
+    {
+      "type": "text",
+      "title": "",
+      "gridPos": { "h": 3, "w": 24, "x": 0, "y": 0 },
+      "options": {
+        "content": "# Test Sensor Graphical Page\n**Real-time Monitoring Dashboard** • Updates every 5 seconds",
+        "mode": "markdown"
+      },
+      "transparent": true
+    },
+    {
+      "type": "gauge",
+      "title": "Sensor 1 - Temperature",
+      "gridPos": { "h": 9, "w": 4, "x": 0, "y": 3 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "targets": [{ "expr": "sensor_value{sensor_id=\"sensor_1\"}" }]
+    },
+    {
+      "type": "gauge",
+      "title": "Sensor 2 - Pressure",
+      "gridPos": { "h": 9, "w": 4, "x": 4, "y": 3 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "targets": [{ "expr": "sensor_value{sensor_id=\"sensor_2\"}" }]
+    },
+    {
+      "type": "gauge",
+      "title": "Sensor 3 - Voltage",
+      "gridPos": { "h": 9, "w": 4, "x": 8, "y": 3 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "targets": [{ "expr": "sensor_value{sensor_id=\"sensor_3\"}" }]
+    },
+    {
+      "type": "gauge",
+      "title": "Sensor 4 - Humidity",
+      "gridPos": { "h": 9, "w": 4, "x": 12, "y": 3 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "targets": [{ "expr": "sensor_value{sensor_id=\"sensor_4\"}" }]
+    },
+    {
+      "type": "gauge",
+      "title": "Sensor 5 - RPM",
+      "gridPos": { "h": 9, "w": 4, "x": 16, "y": 3 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "targets": [{ "expr": "sensor_value{sensor_id=\"sensor_5\"}" }]
+    },
+    {
+      "type": "gauge",
+      "title": "Sensor 6 - Light",
+      "gridPos": { "h": 9, "w": 4, "x": 20, "y": 3 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "targets": [{ "expr": "sensor_value{sensor_id=\"sensor_6\"}" }]
+    },
+    {
+      "type": "timeseries",
+      "title": "All Sensors Live Trend",
+      "gridPos": { "h": 12, "w": 24, "x": 0, "y": 12 },
+      "datasource": { "type": "prometheus", "uid": "PBFA97CFB590B2093" },
+      "targets": [{ "expr": "sensor_value" }],
+      "options": {
+        "legend": { "displayMode": "list", "placement": "bottom" }
+      }
+    }
+  ]
+}

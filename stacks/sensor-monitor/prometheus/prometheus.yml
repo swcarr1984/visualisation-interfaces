@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: 'sensor-app'
+    static_configs:
+      - targets: ['sensor-app:8080']

@@ -1,0 +1,10 @@
+﻿.git
+.gitignore
+README.md
+.vscode
+.idea
+prometheus_data
+grafana_data
+sensor-app/build
+__pycache__
+*.log

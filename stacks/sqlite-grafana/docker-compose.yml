@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  metrics:
+    build: .
+    volumes:
+      - metricsdb:/var/lib/grafana/metricsdb
+
+  grafana:
+    image: grafana/grafana:latest
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_INSTALL_PLUGINS=frser-sqlite-datasource
+    volumes:
+      - metricsdb:/var/lib/grafana/metricsdb
+
+volumes:
+  metricsdb:

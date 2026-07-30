@@ -1,0 +1,27 @@
+﻿# Docker volumes
+prometheus_data/
+grafana_data/
+
+# Build artifacts
+sensor-app/build/
+*.o
+*.exe
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# SQLite DBs
+*.db
+
+# Docker volumes
+db/
+metricsdb/
+var/
+
+
+
